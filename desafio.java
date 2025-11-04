@@ -1,6 +1,18 @@
+import java.util.Scanner;
+
 public class desafio {
     public static void main(String[] args) {
-        
-        System.out.println("Hello, World");
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Informe o nome do seu Herói: ");
+        String nomeHeroi = scanner.next();
+
+        System.out.println("Informe o total de XP do seu Herói: ");
+        int totalXP = scanner.nextInt();
+
+        String nivelHeroi;
+
+
     }
 }
